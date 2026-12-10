@@ -1,0 +1,7 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/landscape/canberra-basin-terrain> a ecopunk:BiomeTerrain ;
+    dct:title "Canberra Basin Temperate Woodland Terrain" ;
+    ecopunk:biomeId "canberra-basin-temperate-woodland" ;
+    ecopunk:primaryLandform <https://ecopunk.org/entity/landscape/canberra-basin-terrain#landform> .

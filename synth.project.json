@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "canberra-basin-terrain",
+  "domain": "biosphere",
+  "asset_kind": "terrain",
+  "work_packet": "TW-10",
+  "biome_id": "canberra-basin-temperate-woodland",
+  "entity_iri": "https://ecopunk.org/entity/landscape/canberra-basin-terrain",
+  "entry_source": "source/canberra-basin-terrain.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
